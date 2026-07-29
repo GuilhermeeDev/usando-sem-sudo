@@ -1,11 +1,12 @@
 # Without Sudo!
-clone este repositório
+Projeto criado com único intuito de melhorar o uso para alunos dos computadores Linux da minha faculdade.
+
+
 ```bash
-git clone https://github.com/GuilhermeeDev/without-sudo.git ~/.without-sudo
-cd ~/.without-sudo
+git clone https://github.com/GuilhermeeDev/without-sudo.git ~/.without-sudo && cd ~/.without-sudo
 ```
 
-faca a instalação inicial
-```
-./init.sh
+Rode o instalador.
+```bash
+./install.sh
 ```
