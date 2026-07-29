@@ -4,8 +4,8 @@
 gsettings set org.gnome.desktop.interface color-scheme 'prefer-dark'
 gsettings set org.mate.interface gtk-theme 'Adwaita-dark'
 
-# Dotfiles de customização (extra)
-git clone https://github.com/daniruiz/dotfiles.git 
+# Dotfiles de customização 
+git clone https://github.com/GuilhermeeDev/dotfiles.git 
 
 # Instalando Homebrew
 mkdir -p homebrew && curl -L https://github.com/Homebrew/brew/tarball/main | tar xz --strip-components 1 -C homebrew
@@ -16,8 +16,8 @@ echo 'eval "$(homebrew/bin/brew shellenv)"' >> ~/.bashrc
 # Extra!
 cat > brew-utils-packages.sh << EOF
 #!/bin/bash
-brew install golang asdf fzf
+brew install asdf fzf
 
-# Adicionando PATH do asdf
+# Adicionando asdf ao PATH padrão
 echo 'export PATH="${ASDF_DATA_DIR:-$HOME/.asdf}/shims:$PATH"' >> ~/.bashrc
 EOF
